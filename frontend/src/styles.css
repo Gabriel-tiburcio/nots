@@ -1,0 +1,28 @@
+:root{
+  --gap: 12px;
+  --max-width: 900px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f7f7f8}
+.app{max-width:var(--max-width);margin:0 auto;padding:16px}
+.header{display:flex;justify-content:space-between;align-items:center;padding:8px 0}
+.brand{font-weight:700;text-decoration:none;color:#111}
+.nav a{margin-left:8px;text-decoration:none;color:#333}
+.searchbar{display:flex;gap:8px;margin-bottom:16px}
+.searchbar input{flex:1;padding:8px}
+.searchbar button{padding:8px}
+.news-list{display:grid;grid-template-columns:1fr;gap:12px}
+.news-card{display:flex;gap:12px;background:#fff;padding:12px;border-radius:8px}
+.news-card .thumb{width:120px;height:80px;object-fit:cover;border-radius:6px}
+.news-body{flex:1}
+.title{margin:0 0 6px 0;font-size:16px}
+.desc{margin:0 0 8px 0;color:#444}
+.meta{font-size:12px;color:#777}
+.actions{margin-top:8px;display:flex;gap:8px}
+.loading,.error,.empty{padding:12px;background:#fff;border-radius:8px;margin-bottom:12px}
+.detail img.detail-image{max-width:100%;height:auto;border-radius:8px}
+
+@media(min-width:800px){
+  .news-list{grid-template-columns:1fr 1fr}
+  .news-card .thumb{width:160px;height:100px}
+}
