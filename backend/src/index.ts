@@ -11,6 +11,8 @@ const GNEWS_API_KEY = process.env.GNEWS_API_KEY;
 
 if (!GNEWS_API_KEY) {
   console.error("Missing GNEWS_API_KEY. Configure .env or environment variables.");
+  // Em ambientes de produção/dev precisamos garantir que a chave esteja presente.
+  process.exit(1);
 }
 
 const app = express();
